@@ -1,0 +1,528 @@
+:root {
+  --red: #d71920;
+  --black: #171717;
+  --white: #ffffff;
+  --grey: #777777;
+  --light: #f7f7f7;
+  --border: #e8e8e8;
+  --green: #18864b;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--black);
+  background: var(--white);
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.navbar {
+  min-height: 76px;
+  padding: 15px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: white;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--black);
+}
+
+.logo span {
+  color: var(--red);
+}
+
+.navbar nav {
+  display: flex;
+  gap: 28px;
+}
+
+.navbar nav a {
+  font-weight: 600;
+}
+
+.navbar nav a:hover,
+.back-link:hover {
+  color: var(--red);
+}
+
+.cart-nav {
+  background: var(--red);
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+.hero {
+  min-height: 460px;
+  padding: 80px 7%;
+  display: flex;
+  align-items: center;
+  color: white;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,.82), rgba(0,0,0,.2)),
+    url("https://images.unsplash.com/photo-1547592180-85f173990554?w=1600")
+    center/cover no-repeat;
+}
+
+.hero-content {
+  max-width: 620px;
+}
+
+.eyebrow {
+  color: #ff777b;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1.12;
+  margin: 15px 0;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.primary-btn {
+  display: inline-block;
+  border: none;
+  background: var(--red);
+  color: white;
+  padding: 12px 19px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background .2s, transform .2s;
+}
+
+.primary-btn:hover {
+  background: #b8141a;
+  transform: translateY(-1px);
+}
+
+.section {
+  padding: 55px 6%;
+}
+
+.section-heading {
+  margin-bottom: 25px;
+}
+
+.section-heading h1,
+.section-heading h2 {
+  font-size: 30px;
+  margin-bottom: 5px;
+}
+
+.section-heading p,
+.muted {
+  color: var(--grey);
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 15px;
+}
+
+.category-card {
+  padding: 20px 10px;
+  background: var(--light);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  text-align: center;
+  font-weight: 700;
+}
+
+.category-card:hover {
+  border-color: var(--red);
+  color: var(--red);
+}
+
+.restaurant-grid,
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.restaurant-card,
+.menu-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0,0,0,.04);
+}
+
+.restaurant-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.restaurant-info,
+.menu-info {
+  padding: 20px;
+}
+
+.restaurant-info h3,
+.menu-info h3 {
+  font-size: 21px;
+  margin: 5px 0;
+}
+
+.restaurant-info p,
+.menu-info p {
+  color: var(--grey);
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.demo-label {
+  color: var(--red);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+  flex-wrap: wrap;
+}
+
+.card-bottom strong,
+.menu-info strong {
+  color: var(--red);
+}
+
+.muted {
+  font-size: 13px;
+}
+
+.promo {
+  margin: 20px 6% 55px;
+  padding: 40px;
+  background: var(--black);
+  color: white;
+  border-radius: 15px;
+}
+
+.promo span {
+  color: #ff777b;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.promo h2 {
+  font-size: 30px;
+  margin: 8px 0;
+}
+
+.footer {
+  background: var(--black);
+  color: white;
+  padding: 25px 6%;
+  text-align: center;
+  font-size: 14px;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 25px;
+  color: var(--red);
+  font-weight: 700;
+}
+
+.restaurant-banner {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 20px;
+}
+
+.restaurant-details {
+  margin-bottom: 35px;
+}
+
+.restaurant-details h1 {
+  font-size: 32px;
+}
+
+.menu-card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+
+.menu-info .primary-btn {
+  margin-top: 12px;
+}
+
+.checkout-page {
+  max-width: 1250px;
+  margin: auto;
+  min-height: 70vh;
+}
+
+.checkout-layout {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 25px;
+  align-items: start;
+}
+
+.checkout-form-card,
+.order-summary,
+.success-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.04);
+}
+
+.checkout-form-card h2,
+.order-summary h2 {
+  font-size: 21px;
+  margin: 8px 0 17px;
+}
+
+.checkout-form-card h2:not(:first-child) {
+  margin-top: 28px;
+}
+
+.checkout-form-card label {
+  display: block;
+  font-weight: 600;
+  margin: 13px 0 6px;
+}
+
+.checkout-form-card input:not([type="radio"]),
+.checkout-form-card select,
+.checkout-form-card textarea {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d9d9d9;
+  border-radius: 8px;
+  background: white;
+  outline: none;
+}
+
+.checkout-form-card input:focus,
+.checkout-form-card select:focus,
+.checkout-form-card textarea:focus {
+  border-color: var(--red);
+}
+
+.choice-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.checkout-form-card .choice-card {
+  border: 1px solid var(--border);
+  padding: 14px;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.choice-card input {
+  margin-right: 7px;
+}
+
+.payment-options {
+  display: grid;
+  gap: 7px;
+}
+
+.checkout-form-card .payment-options label {
+  padding: 10px;
+  margin: 0;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.payment-options input {
+  margin-right: 8px;
+}
+
+.notice {
+  margin-top: 15px;
+  padding: 13px;
+  background: #fff5e9;
+  border-radius: 8px;
+  color: #805018;
+}
+
+.small-note {
+  color: var(--grey);
+  font-size: 12px;
+  margin: 15px 0;
+}
+
+.place-order-btn {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.order-summary {
+  position: sticky;
+  top: 100px;
+}
+
+.checkout-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.checkout-item small {
+  display: block;
+  color: var(--grey);
+}
+
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 20px;
+  font-size: 19px;
+}
+
+.summary-total strong {
+  color: var(--red);
+}
+
+.empty-message,
+.success-card {
+  text-align: center;
+  padding: 35px;
+}
+
+.empty-message p,
+.success-card p {
+  margin: 10px 0 18px;
+  color: var(--grey);
+}
+
+.success-card h2 {
+  color: var(--green);
+  margin-bottom: 12px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 850px) {
+  .category-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .restaurant-grid,
+  .menu-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .checkout-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .order-summary {
+    position: static;
+  }
+}
+
+@media (max-width: 550px) {
+  .navbar {
+    padding: 12px 4%;
+    flex-wrap: wrap;
+  }
+
+  .navbar nav {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 18px;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+
+  .hero {
+    min-height: 390px;
+    padding: 55px 6%;
+  }
+
+  .section {
+    padding: 38px 5%;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .restaurant-grid,
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .promo {
+    margin: 10px 5% 35px;
+    padding: 25px;
+  }
+
+  .promo h2 {
+    font-size: 23px;
+  }
+
+  .checkout-form-card,
+  .order-summary {
+    padding: 18px;
+  }
+}
